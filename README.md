@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Druckcc 👋
+# Hi, I'm maicc 👋
 
 **计算机科学与技术大一在读 · 把课堂知识做成能用的东西**
 
