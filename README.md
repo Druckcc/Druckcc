@@ -28,7 +28,7 @@
 
 | 项目 | 说明 |
 |---|---|
-| [FlowWork（项目计时器）](https://github.com/Druckcc/flowwork) | 团队协作项目计时与任务管理，桌面+移动端，AI 判定与审计留痕 |
+| [FlowWork（项目计时器）](https://github.com/Druckcc/flowwork-intro) | 团队协作项目计时与任务管理，桌面+移动端，AI 判定与审计留痕 |
 | [AI 调度台](https://github.com/Druckcc/ai-diaodutai) | 本地 AI 任务调度面板，多模型统一分派、知识库与自动化工作流 |
 | [codex-key-switcher](https://github.com/Druckcc/codex-key-switcher) | Codex 多配置 API key 切换，密钥本地 DPAPI 加密 |
 | [学习家教站](https://github.com/Druckcc/studyhub) | 学习资料与家教信息网站，已上线 |
